@@ -4,7 +4,7 @@ date: 2023-12-18T22:34:40-08:00
 draft: false
 ---
 
-At A Better Ride, I respect your privacy and believe in transparency. Here's a brief overview of my commitment to safeguarding your information:
+I respect your privacy and believe in transparency. Here's a brief overview of my commitment to safeguarding your information:
 
 1. **No Personal Information Collection**:
 I do not collect any personal information that can be traced back to you as an individual. 
